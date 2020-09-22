@@ -1,4 +1,4 @@
-@[TOC]
+
 ## d1
  this is edit 1
 ### d2 is guide
